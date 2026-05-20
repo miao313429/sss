@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的AI助手</title>
+    <style>
+        body {
+            text-align: center;
+            padding-top: 80px;
+            background: #f5f5f5;
+            margin: 0;
+            font-family: "PingFang SC", sans-serif;
+        }
+        h1 { color: #333; }
+        p { color: #666; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>你好！我是你的AI助手</h1>
+    <p>点击右下角悬浮按钮开始对话</p>
+
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7641502485911535652',
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_********',
+      onRefreshToken: function () {
+        return 'pat_********'
+      }
+    }
+  });
+</script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
